@@ -401,7 +401,7 @@
     <!-- 开场按钮 -->
     <div id="start-overlay" class="hidden">
         <button id="start-btn">开启礼物</button>
-        <div class="start-tip">点击开启 25 岁专属星空 · 建议打开声音</div>
+        <div class="start-tip">点击开启 26 岁专属星空 · 建议打开声音</div>
     </div>
 
     <!-- 蛋糕上方祝福标题 -->
@@ -486,7 +486,7 @@
             "这次换我送你\n一台记录旅行的相机",
             "那些不经意\n随手拍下的照片",
             "终将被时间\n赋予最珍贵的意义",
-            "愿25岁的旅程\n皆是值得留下的风景"
+            "愿26岁的旅程\n皆是值得留下的风景"
         ];
         let cakeTitleText = "Happy Birthday Zora";
 
@@ -802,7 +802,7 @@
                 }
             }
 
-            // 5) 蛋糕最顶部：立体发光粒子「25」年龄数字 + 双蜡烛火焰！
+            // 5) 蛋糕最顶部：立体发光粒子「26」年龄数字 + 双蜡烛火焰！
             const numCanvas = document.createElement('canvas');
             numCanvas.width = 420;
             numCanvas.height = 240;
@@ -813,7 +813,7 @@
             nctx.font = '800 175px Georgia, "Times New Roman", serif';
             nctx.textAlign = 'center';
             nctx.textBaseline = 'middle';
-            nctx.fillText('25', 210, 128);
+            nctx.fillText('26', 210, 128);
             const nData = nctx.getImageData(0, 0, 420, 240).data;
             const numPts = [];
             for (let y = 0; y < 240; y += 2) {
@@ -1228,7 +1228,7 @@
                 });
             });
 
-            // 6.5s - 9.5s：粒子聚合成主标题「25岁 生日快乐」
+            // 6.5s - 9.5s：粒子聚合成主标题「咏茵 生日快乐」
             schedule(6500, () => {
                 currentPhase = PHASE.GREETING;
                 const data = sampleTextToParticles(particleGreetingText, 165, 0.040, [1.0, 0.95, 0.82]);
